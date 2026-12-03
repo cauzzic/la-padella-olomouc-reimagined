@@ -48,3 +48,13 @@ describe('reservation links', () => {
     }
   });
 });
+
+describe('order link', () => {
+  it('sends guests to the Choice ordering page in the same tab', async () => {
+    const { ORDER_URL } = await import('@/lib/reservations');
+    expect(ORDER_URL).toBe('https://lapadellaolomouc.choiceqr.com/delivery/section:pizza/pizza');
+    const src = read('routes/index.tsx');
+    expect(src).toContain('<a href={ORDER_URL}>Objednat');
+    expect(src).not.toContain('hd.digital');
+  });
+});
