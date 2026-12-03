@@ -23,6 +23,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -57,6 +58,7 @@ export type Database = {
           updated_at: string
           volume: string | null
         }
+        ComputedFields: never
         Insert: {
           allergens?: number[]
           brand?: string | null
@@ -108,6 +110,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -140,6 +143,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -178,6 +182,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           allergens?: number[]
           category_id: string
@@ -238,6 +243,7 @@ export type Database = {
           valid_from: string | null
           valid_to: string | null
         }
+        ComputedFields: never
         Insert: {
           allergens?: number[]
           created_at?: string
@@ -276,6 +282,7 @@ export type Database = {
           updated_at: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           key: string
           updated_at?: string
@@ -295,6 +302,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -322,6 +330,7 @@ export type Database = {
           sort_order: number
           weekday: number
         }
+        ComputedFields: never
         Insert: {
           allergens?: number[]
           created_at?: string
@@ -367,6 +376,7 @@ export type Database = {
           valid_from: string
           valid_to: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
